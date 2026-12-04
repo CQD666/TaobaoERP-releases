@@ -1,1 +1,13 @@
-{"updated":"","disabled":{},"expire":{}}
+{
+  "payload": {
+    "version": 4,
+    "updated": "2026-12-04 16:13",
+    "enforce": false,
+    "grace_days": 7,
+    "keys": {},
+    "expire": {
+      "D9AFE0D63489DFC5": "20270101"
+    }
+  },
+  "sig": "TOzpdIRk_IBOSX8pn4b0qNmIE0d1jsoEf4XypVBcJbt5udTLhWa6McYx4ENHAwmhCrUVEMAMWycO-HIo9Pw3BA"
+}
