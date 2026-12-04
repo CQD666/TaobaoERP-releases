@@ -4,17 +4,10 @@
     "updated": "2026-12-04 16:15",
     "enforce": false,
     "grace_days": 7,
-    "keys": {
-      "f08958c88381e06b": {
-        "m": "A8CDB238068E24AB",
-        "exp": "202612111615",
-        "st": "on",
-        "note": "自测"
-      }
-    },
+    "keys": {},
     "expire": {
       "D9AFE0D63489DFC5": "20270101"
     }
   },
-  "sig": "H9sCK2Q7HjKsm0Cpd2Mkm3FiTOZZKs9y9kmbs3oXbklIhhES8Uuq63RB5Vb5Pm_7_jwb4qt6teZXWfnHGq5FAA"
+  "sig": "GlypLOSXwooTO2JG_Bhr34eHab2Hp2_dUtpFrTDBWvMQKHae7sgWXpWvqLVZ5JU_wTf-eickyBIyCnZprul5CQ"
 }
