@@ -1,13 +1,20 @@
 {
   "payload": {
     "version": 4,
-    "updated": "2026-12-04 16:13",
+    "updated": "2026-12-04 16:15",
     "enforce": false,
     "grace_days": 7,
-    "keys": {},
+    "keys": {
+      "f08958c88381e06b": {
+        "m": "A8CDB238068E24AB",
+        "exp": "202612111615",
+        "st": "on",
+        "note": "自测"
+      }
+    },
     "expire": {
       "D9AFE0D63489DFC5": "20270101"
     }
   },
-  "sig": "TOzpdIRk_IBOSX8pn4b0qNmIE0d1jsoEf4XypVBcJbt5udTLhWa6McYx4ENHAwmhCrUVEMAMWycO-HIo9Pw3BA"
+  "sig": "H9sCK2Q7HjKsm0Cpd2Mkm3FiTOZZKs9y9kmbs3oXbklIhhES8Uuq63RB5Vb5Pm_7_jwb4qt6teZXWfnHGq5FAA"
 }
