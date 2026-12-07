@@ -1,13 +1,26 @@
 {
   "payload": {
     "version": 4,
-    "updated": "2026-12-04 16:22",
+    "updated": "2026-12-07 12:48",
     "enforce": false,
     "grace_days": 7,
-    "keys": {},
+    "keys": {
+      "90652d4743d23fb0": {
+        "m": "D9AFE0D63489DFC5",
+        "exp": "202612162039",
+        "st": "on",
+        "note": "毛杰（旧记录）"
+      },
+      "290555719cd15c51": {
+        "m": "6CA611CFBA690FA8",
+        "exp": "202612081244",
+        "st": "on",
+        "note": ""
+      }
+    },
     "expire": {
       "D9AFE0D63489DFC5": "20270101"
     }
   },
-  "sig": "hgwxbSZPdzEYFpCHVgiyoj0iAQnVLG6XP6QSk3z3wIXqGQTRa9bpFqBx9AVDPneM1vinWzkAkkJTMbFAyuEtDg"
+  "sig": "pmxFQkZUpUMt7LJooVoPKOXezffQLtNzRMutU54e9AuEkZNtgHXt3V5m5UZO-CM4J9qmeZpr8HUxn_27tHjVDg"
 }
