@@ -1,7 +1,7 @@
 {
   "payload": {
     "version": 4,
-    "updated": "2026-12-07 15:45",
+    "updated": "2026-12-08 11:52",
     "enforce": false,
     "grace_days": 7,
     "keys": {
@@ -13,7 +13,7 @@
       },
       "290555719cd15c51": {
         "m": "6CA611CFBA690FA8",
-        "exp": "202612081844",
+        "exp": "202701071152",
         "st": "on",
         "note": "毛杰2"
       },
@@ -28,5 +28,5 @@
       "D9AFE0D63489DFC5": "20270101"
     }
   },
-  "sig": "Zs0OK2pezx8eGG-b7Z7DzCiqT4ZBfupC25RBDWFhlVBOohMWe5RwwDGoqi0CqBPsMLoUPEx_gvXhI1RGkZsaAA"
+  "sig": "K0IlwY7EnR3SuASFVd2F7NNp_YMcOMpMh57fBQdV-1wraGMPugqaayBS1FdaRSui9fWs6kNFWejEfutu2Q0xDw"
 }
