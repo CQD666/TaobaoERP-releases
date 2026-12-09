@@ -1,7 +1,7 @@
 {
   "payload": {
     "version": 4,
-    "updated": "2026-12-09 16:41",
+    "updated": "2026-12-09 16:42",
     "enforce": false,
     "grace_days": 7,
     "keys": {
@@ -34,5 +34,5 @@
       "D9AFE0D63489DFC5": "20270101"
     }
   },
-  "sig": "ZMs5igSVspELg6ObuUXJxkAdngqUQrwjbGyVMTHjYEddA96ErzDWzL63AOFXw7OkAlc2HZC5h16onVn7V2W0DA"
+  "sig": "zlN4ngh3NFrU7XyIAJOBvTknL15JssSsHXnncDlTUdC8jK_OdRun3NIv10p30eOzoACBIiY2M-NKWvYvs4L3Cg"
 }
