@@ -1,12 +1,17 @@
 {
-  "version": "1.3.49",
+  "version": "1.3.54",
   "notes": [
-    "更新检查新增 raw 兜底：api.github.com 和 github.com 都连不上时，改从仓库根 latest.json 的国内加速通道取版本，不再掉回老种子",
-    "本地类目库随包分发：category_local_cache.json 打进安装包，「设置淘宝类目」不再报本地类目库未加载",
-    "滑块看守修复 + 尺寸表空行补齐 + 尺寸表提醒二次提交 + 批量管理续翻清空"
+    "卡密校验改走 GitHub 授权名单，不再依赖已停用的云端通道，校验更快更稳",
+    "检查更新切换为 GitHub Release 通道，支持 4 路分片并发下载，大包下载明显提速",
+    "新增静默在线状态上报（每 5 分钟一次），发卡端可看到客户机器是否在线、版本、卡密剩余",
+    "授权到期、停用、延期改为 5 分钟内下发生效（原来最长 1 小时）",
+    "修复详情图超长、SKU 规格图与主图混用的问题",
+    "修复类目属性必填项在换类目后未重新匹配的问题",
+    "服装类无材质数据时默认填「聚酯纤维」，避免必填项卡提交",
+    "修复发布队列重复执行与状态机卡死自动恢复"
   ],
-  "filename": "TaobaoERP_setup_1.3.49.exe",
-  "sha256": "c2790278d320d10a16a60f78d3080b3df5344e0b1a397560c0bca24a47fe6c94",
-  "size": 88679720,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.49/TaobaoERP_setup_1.3.49.exe"
+  "filename": "TaobaoERP_setup_1.3.54.exe",
+  "sha256": "5e2f10f107c4432e81bbed3bf0c54e094c6cf91165d0c879c1d20cc119209ebd",
+  "size": 88692758,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.54/TaobaoERP_setup_1.3.54.exe"
 }
