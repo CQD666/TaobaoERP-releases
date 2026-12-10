@@ -1,13 +1,13 @@
 {
-  "version": "1.3.47",
+  "version": "1.3.48",
   "notes": [
-    "本地类目库随包分发：category_local_cache.json（18157 条 路径+catId）打进安装包，「设置淘宝类目」不再报本地类目库未加载",
-    "类目库支持数据目录热修：随包文件缺失时自动读数据目录下的同名文件，不用重装",
-    "版本更新检查三源兜底：api.github.com 连不上时改走 github.com 302 探路取版本",
+    "更新检查新增 raw 兜底：api.github.com 和 github.com 都连不上时，改从仓库根 latest.json 的国内加速通道取版本，不再掉回老种子",
+    "发版流程随版本同步提交 latest.json 到仓库根，客户端永远能查到最新版本号",
+    "本地类目库随包分发：category_local_cache.json 打进安装包，「设置淘宝类目」不再报本地类目库未加载",
     "滑块看守修复 + 尺寸表空行补齐 + 尺寸表提醒二次提交 + 批量管理续翻清空"
   ],
-  "filename": "TaobaoERP_setup_1.3.47.exe",
-  "sha256": "c6a90b4c2e00a29c605aa20e0705c17f7608cf416af274de1954f2d35afbd0fd",
-  "size": 88671271,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.47/TaobaoERP_setup_1.3.47.exe"
+  "filename": "TaobaoERP_setup_1.3.48.exe",
+  "sha256": "49eff68bb01d67fcf6580ebbc20d8b2f73911154da238cb0c566a416e8fb11ef",
+  "size": 88673266,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.48/TaobaoERP_setup_1.3.48.exe"
 }
