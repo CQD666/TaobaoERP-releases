@@ -1,13 +1,13 @@
 {
-  "version": "1.3.70",
+  "version": "1.3.71",
   "notes": [
-    "采集商品入库即自动识别类目：拼多多/1688 采集完直接带淘宝类目，采集箱不再显示无类目",
-    "采集箱里已有的历史商品也会自动补显示类目，不用一条条点「识别类目」",
-    "类目覆盖 T恤/毛衣/针织衫/衬衫/卫衣/马甲/半身裙/牛仔裤/羽绒服/套装 等女装主力品类",
-    "「识别类目」按钮接入同一套识别逻辑，批量识别命中率大幅提高"
+    "修「发布设置改完又跳回」：上架方式/自动提交/同店间隔现在真正写进设置，刷新不回默认",
+    "修「始终不自动点提交」：多个入队入口写死的「放入仓库+人工确认」全部去掉，统一跟随铺货设置",
+    "保存铺货设置不再强制把自动提交改回开启、不再把提交通道打回旧通道",
+    "采集箱单件发布、批量发布弹窗改为打开时读取你当前的设置值"
   ],
-  "filename": "TaobaoERP_setup_1.3.70.exe",
-  "sha256": "644efbbb06acac3c840c3f24c4ae31cad97d8685447eb56b24f20c6302333f56",
-  "size": 88892414,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.70/TaobaoERP_setup_1.3.70.exe"
+  "filename": "TaobaoERP_setup_1.3.71.exe",
+  "sha256": "b3a9d986bf443ceb188ffc42de91fd1fdf26c6780625bae0bb29030d4eba0c7d",
+  "size": 88894541,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.71/TaobaoERP_setup_1.3.71.exe"
 }
