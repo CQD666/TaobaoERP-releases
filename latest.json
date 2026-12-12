@@ -1,13 +1,13 @@
 {
-  "version": "1.3.71",
+  "version": "1.3.72",
   "notes": [
-    "修「发布设置改完又跳回」：上架方式/自动提交/同店间隔现在真正写进设置，刷新不回默认",
-    "修「始终不自动点提交」：多个入队入口写死的「放入仓库+人工确认」全部去掉，统一跟随铺货设置",
-    "保存铺货设置不再强制把自动提交改回开启、不再把提交通道打回旧通道",
-    "采集箱单件发布、批量发布弹窗改为打开时读取你当前的设置值"
+    "修「检查更新不能自动更新」：发现新版本时按钮就地变成「立即更新 v最新版」",
+    "点「立即更新」直接在软件里弹出更新面板并自动开始下载（镜像选最快线路 + 断点续传）",
+    "下载完点一次「立即安装并重启」即可，不用再回工作台顶栏找入口",
+    "去掉打包版顶栏那个点了必失败的重复「检查更新」按钮"
   ],
-  "filename": "TaobaoERP_setup_1.3.71.exe",
-  "sha256": "b3a9d986bf443ceb188ffc42de91fd1fdf26c6780625bae0bb29030d4eba0c7d",
-  "size": 88894541,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.71/TaobaoERP_setup_1.3.71.exe"
+  "filename": "TaobaoERP_setup_1.3.72.exe",
+  "sha256": "66adcdf88bf2197765f408be1ff9a8cc409742d57bf9af5150c1f0dc0ea9f5a3",
+  "size": 88904411,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.72/TaobaoERP_setup_1.3.72.exe"
 }
