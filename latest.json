@@ -1,11 +1,11 @@
 {
-  "version": "1.3.96",
+  "version": "1.3.97",
   "notes": [
-    "【安装包自动清理旧版本+彻底覆盖】安装前自动结束所有旧ERP进程释放占用、删除旧程序目录全量重装，根治装了新版仍跑旧代码仍弹form上传窗；登录态/采集数据/浏览器profile在数据目录完整保留不受影响",
-    "含删除form填表通道：一律极速直传|保留销售属性全名保真/跨版本旧页自愈/主图5张勾选"
+    "【彻底消除上传结果窗】根治fast极速通道仍弹素材库上传结果窗：详情图已直传后又多余下载回来走chooser逐批5张写页面编辑器，现强制跳过该冗余步骤，提交包带全量直传图保证详情页完整",
+    "含安装包自动清理旧版彻底覆盖、删除form通道、销售属性全名保真/主图5张勾选"
   ],
-  "filename": "TaobaoERP_setup_1.3.96.exe",
-  "sha256": "17088f35824ea77f63e288b85932f9b5c8f025b6af7aa8db6b64df3d33bb166a",
-  "size": 181971240,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.96/TaobaoERP_setup_1.3.96.exe"
+  "filename": "TaobaoERP_setup_1.3.97.exe",
+  "sha256": "719ce82a5784261471ff988aaf134313f92dc63d4bd3cce2aac0616075aa1c66",
+  "size": 181963895,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.97/TaobaoERP_setup_1.3.97.exe"
 }
