@@ -1,12 +1,11 @@
 {
-  "version": "1.3.94",
+  "version": "1.3.95",
   "notes": [
-    "【销售属性全名保真】根治「自定义属性值（黑色2）重复」整单拒：删除填表路径第二处主色压缩正则（曾把黑色开衫+栗、黑色开衫+粉雾海都压成黑色再补号成两个黑色2），8个款式按原始采集全名填充，不去重不补号",
-    "【跨版本旧页自愈】升级后自动作废旧版本填写的发布页context并强制重填，不再复用旧的黑色2/重复主图脏表单",
-    "保留1.3.88全部修复：V4尺码表回滚阻断、派单绑定、主图5张一次勾选、视频链路"
+    "【删除form逐项填表通道】彻底移除会弹「上传结果」窗的旧填表模式（详情图每批5张走素材库chooser），所有发布一律走极速直传通道（upload.api图片直传+提交包整体覆盖，同电商助手）；老客户配置c10_shelf.fast=false自动迁移为true，设置页/前端双重强制，旧版本旧配置无法回退form",
+    "保留1.3.94全部修复：销售属性全名保真(无黑色2重复)、跨版本旧页自愈、主图5张一次勾选、V4尺码表回滚阻断"
   ],
-  "filename": "TaobaoERP_setup_1.3.94.exe",
-  "sha256": "a295cad4dcc41f8e9595df2fa798607c9f2644d5df156f4a4a599d2769449db4",
-  "size": 181969194,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.94/TaobaoERP_setup_1.3.94.exe"
+  "filename": "TaobaoERP_setup_1.3.95.exe",
+  "sha256": "b1e44451e406e9cf42f9c687ec03f77dc098aeea1d86b33f60677876a50096a2",
+  "size": 181966751,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.3.95/TaobaoERP_setup_1.3.95.exe"
 }
