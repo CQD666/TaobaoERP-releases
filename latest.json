@@ -1,14 +1,11 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "notes": [
-    "★发布通道收敛：客户端只保留 payload 整包提交（整份载荷覆盖），旧「逐条填表 form」通道彻底删除、不打进安装包；设置页提交通道只剩整包一项，历史 form 配置自动纠正。",
-    "拼多多真实库存：新增规格弹层 skuInfos 通道取真实库存/券后价/规格图，「补真实库存」改为弹层优先、render 兜底，失败给出明确登录提示。",
-    "入队失败修复：采集缺失库存不再当 0 件，按采集设置兜底；未知库存不参与最低库存剔除，真实低库存照旧剔除。",
-    "批量改价真改：去掉试运行，改走卖家中心 fastEdit 官方改价接口，改完回读校验。",
-    "主图 5 张一次勾选（按采集图 URL 指纹匹配，不拿别的图凑数）；厚薄分辨不出落「常规」，不再误填超薄；保留 1.4.2 尺码图/3:4 图/主图派生判重修复。"
+    "类目属性解包修复：拼多多采集的「服装版型/穿着方式/流行元素」等属性值是 Python str(list) 形态（如 [修身]、[套头]），旧逻辑把整串原样写进 catProp 并当成一个选项去页面点选，导致淘宝「重要属性 7/9 仍缺版型分类/穿着方式」硬刹车、发布失败。",
+    "现统一解包成真实值，并按官方选项 {id,name,raw_name} 正确命中；job906 商品367 真机验证 9/9 达标、一次发布成功、SKU 20 行全落库、无重复。"
   ],
-  "filename": "TaobaoERP_setup_1.4.3.exe",
-  "sha256": "f5e3dbc7de5497b351f327920984faa515df02ddf8cda5136808e8723843bba2",
-  "size": 181840577,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.3/TaobaoERP_setup_1.4.3.exe"
+  "filename": "TaobaoERP_setup_1.4.4.exe",
+  "sha256": "1d1b70903d75107e70b1aaa0966206cb69dfc5a4c7c8a5922fdf128f82d3a979",
+  "size": 181898886,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.4/TaobaoERP_setup_1.4.4.exe"
 }
