@@ -1,11 +1,13 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.7",
   "notes": [
-    "类目属性解包修复：拼多多采集的「服装版型/穿着方式/流行元素」等属性值是 Python str(list) 形态（如 [修身]、[套头]），旧逻辑把整串原样写进 catProp 并当成一个选项去页面点选，导致淘宝「重要属性 7/9 仍缺版型分类/穿着方式」硬刹车、发布失败。",
-    "现统一解包成真实值，并按官方选项 {id,name,raw_name} 正确命中；job906 商品367 真机验证 9/9 达标、一次发布成功、SKU 20 行全落库、无重复。"
+    "★编辑页必须带 catId：根治「铺货/翻新后编辑页类目与采集类目不一致，属性必填项怎么都填不上、前端反复报必填」的死结。现在打开编辑页同时带 itemId+catId，页面类目跟随采集类目，属性控件才加载得出来。",
+    "★类目属性直写前端组件：catProp 按 p- 前缀写入页面组件模型（电商助手同款做法），红字「必填项不能为空」消除、已填写比例不再 0%，不再逐个 UI 点选（原来 240 秒还填不全）。",
+    "★天猫分销自动兜底：主通道撞每日发品上限时，自动切「铺货→取消关联→翻新提交」继续发；未开通分销则明确提示停发，不空转；带防重复触发标记，不会无限重投。",
+    "保留 1.4.6 修复：主图选卡顺序错乱与重复、库存 1000 被误判低于 150。"
   ],
-  "filename": "TaobaoERP_setup_1.4.4.exe",
-  "sha256": "1d1b70903d75107e70b1aaa0966206cb69dfc5a4c7c8a5922fdf128f82d3a979",
-  "size": 181898886,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.4/TaobaoERP_setup_1.4.4.exe"
+  "filename": "TaobaoERP_setup_1.4.7.exe",
+  "sha256": "f492a803a2b7cb7a10015043dc185c57acc02c7b15c7bcbad80085f0ec382a5d",
+  "size": 181879594,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.7/TaobaoERP_setup_1.4.7.exe"
 }
