@@ -1,38 +1,33 @@
 {
   "payload": {
     "version": 4,
-    "updated": "2026-12-09 16:42",
+    "updated": "2026-12-20 18:32",
     "enforce": false,
     "grace_days": 7,
     "keys": {
-      "90652d4743d23fb0": {
-        "m": "D9AFE0D63489DFC5",
-        "exp": "202612162039",
-        "st": "on",
-        "note": "毛杰（旧记录）"
-      },
       "290555719cd15c51": {
         "m": "6CA611CFBA690FA8",
         "exp": "202701071152",
         "st": "on",
         "note": "毛杰2"
       },
-      "5c2ae04b5aa5ccae": {
-        "m": "AD1EAC21B5A547C7",
-        "exp": "202701061532",
-        "st": "on",
-        "note": "毛杰1"
-      },
       "2c1997ee540ab187": {
         "m": "DE2BB29172F50B38",
         "exp": "202701081641",
         "st": "on",
-        "note": ""
+        "note": "毛杰楼上"
+      },
+      "98c496617e97a0c2": {
+        "m": "84C4A048EB1039D5",
+        "exp": "202701191832",
+        "st": "on",
+        "note": "毛杰楼下"
       }
     },
+    "ping_at": 1797762732,
     "expire": {
       "D9AFE0D63489DFC5": "20270101"
     }
   },
-  "sig": "zlN4ngh3NFrU7XyIAJOBvTknL15JssSsHXnncDlTUdC8jK_OdRun3NIv10p30eOzoACBIiY2M-NKWvYvs4L3Cg"
+  "sig": "hUIJX6HyFSkwrv0AkdAMjB-PULmT8QqWl5Z0mxnLnj4Q8civwidN7giYqCvUSploEeQMFkyQGTSvlt-_JZvYCg"
 }
