@@ -11,7 +11,7 @@
     "修复有风控不弹窗：r2 兜底开关 + 熔断路径补弹窗；人工接管加用户锁防抢"
   ],
   "filename": "TaobaoERP_setup_1.4.13.exe",
-  "sha256": "63c060c13c0109021828196f5267f971e3429d286c230a291c3e576c2f791933",
-  "size": 181955769,
+  "sha256": "faa07e04e1783c1ff8ebff49ea9b91e923dc527830f88119811e4ffd2d6c92ba",
+  "size": 181967635,
   "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.13/TaobaoERP_setup_1.4.13.exe"
 }
