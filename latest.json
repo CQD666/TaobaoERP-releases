@@ -1,10 +1,17 @@
 {
-  "version": "1.4.12",
+  "version": "1.4.13",
   "notes": [
-    "提示音升级：完成/失败/滑块三件事各自可选音色（新增少女、萝莉、御姐、东北、陕西、川渝、粤语等13种，保留原提示音），支持逐项试听；首页与发布队列页同步生效"
+    "提示音升级：14 种音色按「完成 / 失败 / 有滑块」分别可选，每项可试听；音质重制为 44.1kHz/160kbps，语速更自然",
+    "提示音文案统一为「完成啦 / 失败啦 / 有滑块」，新增川渝、东北、陕西、粤语等口音",
+    "采集期三要素去重（标题+价格+SKU 规格），减少同款重复入库",
+    "修复编辑页九宫格验证码漏判导致任务静默卡死",
+    "修复上传探活挂死（跨域 CORS fetch）与「验证卡住熔断误杀」循环",
+    "队列新增运行中任务「停止 / 删除 / 继续」，未发布视图执行中置顶",
+    "采集箱每页条数可选 20 / 50 / 100 / 300",
+    "修复有风控不弹窗：r2 兜底开关 + 熔断路径补弹窗；人工接管加用户锁防抢"
   ],
-  "filename": "TaobaoERP_setup_1.4.12.exe",
-  "sha256": "6dc2d65faf2de14cf8199dd1d7a7af5a54842fde96543b889810baced8b37b23",
-  "size": 181918790,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.12/TaobaoERP_setup_1.4.12.exe"
+  "filename": "TaobaoERP_setup_1.4.13.exe",
+  "sha256": "63c060c13c0109021828196f5267f971e3429d286c230a291c3e576c2f791933",
+  "size": 181955769,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.13/TaobaoERP_setup_1.4.13.exe"
 }
