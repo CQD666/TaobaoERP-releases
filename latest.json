@@ -1,17 +1,13 @@
 {
-  "version": "1.4.13",
+  "version": "1.4.14",
   "notes": [
-    "提示音升级：14 种音色按「完成 / 失败 / 有滑块」分别可选，每项可试听；音质重制为 44.1kHz/160kbps，语速更自然",
-    "提示音文案统一为「完成啦 / 失败啦 / 有滑块」，新增川渝、东北、陕西、粤语等口音",
-    "采集期三要素去重（标题+价格+SKU 规格），减少同款重复入库",
-    "修复编辑页九宫格验证码漏判导致任务静默卡死",
-    "修复上传探活挂死（跨域 CORS fetch）与「验证卡住熔断误杀」循环",
-    "队列新增运行中任务「停止 / 删除 / 继续」，未发布视图执行中置顶",
-    "采集箱每页条数可选 20 / 50 / 100 / 300",
-    "修复有风控不弹窗：r2 兜底开关 + 熔断路径补弹窗；人工接管加用户锁防抢"
+    "修复图片直传首批 183 秒挂死（页面内上传改用 XHR，消除「未返回结果」批量失败）",
+    "修复分销翻新「不是枚举的属性值」失败（按页面真实类目 schema 校验并剔除/纠正非法枚举）",
+    "修复采集类目属性直写覆盖合法值（仅放行目标类目存在的 PID 与官方枚举选项）",
+    "用户手动调出的窗口改为持久锁，后台任务不再自动隐藏，需点「隐藏浏览器」手动收回"
   ],
-  "filename": "TaobaoERP_setup_1.4.13.exe",
-  "sha256": "faa07e04e1783c1ff8ebff49ea9b91e923dc527830f88119811e4ffd2d6c92ba",
-  "size": 181967635,
-  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.13/TaobaoERP_setup_1.4.13.exe"
+  "filename": "TaobaoERP_setup_1.4.14.exe",
+  "sha256": "4b09018b39ea564b6df26e056db3667fcebdf7b2c35080dc46ce4c190bd96881",
+  "size": 181996834,
+  "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.14/TaobaoERP_setup_1.4.14.exe"
 }
