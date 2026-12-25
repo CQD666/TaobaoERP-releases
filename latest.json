@@ -7,7 +7,7 @@
     "用户手动调出的窗口改为持久锁，后台任务不再自动隐藏，需点「隐藏浏览器」手动收回"
   ],
   "filename": "TaobaoERP_setup_1.4.14.exe",
-  "sha256": "4b09018b39ea564b6df26e056db3667fcebdf7b2c35080dc46ce4c190bd96881",
-  "size": 181996834,
+  "sha256": "c7c5be0b6b3b770933d9ac64feaf8d27e68744983732fddeac5b30493618f613",
+  "size": 181964280,
   "url": "https://github.com/CQD666/TaobaoERP-releases/releases/download/v1.4.14/TaobaoERP_setup_1.4.14.exe"
 }
